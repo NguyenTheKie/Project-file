@@ -1,0 +1,13 @@
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\bin\Debug\FoodOrderingSystem.exe.config
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\bin\Debug\FoodOrderingSystem.exe
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\bin\Debug\FoodOrderingSystem.pdb
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.exe
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.pdb
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.FormManager.resources
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.ShipperForm.resources
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.csproj.GenerateResource.cache
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.CustomerForm.resources
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.ManagerForm.resources
+C:\Users\Admin\Documents\Visual Studio 2022\FoodOrderingSystem\FoodOrderingSystem\obj\Debug\FoodOrderingSystem.LoginForm.resources
